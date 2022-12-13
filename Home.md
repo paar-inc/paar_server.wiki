@@ -1,6 +1,7 @@
 Welcome to the paar_server wiki!
 
 Below is every iteration of the paar 1.0 Chrome Extension demo videos:
+
 [Demo Video 1](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8b4df0fa-f3d2-4cf3-808e-21be150cc4f0/new_demo_%282%29.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221212%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221212T180629Z&X-Amz-Expires=86400&X-Amz-Signature=40ed44a013c08948971c6aa6ad81f8258a2156c61d03c045de002029cb3221a4&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22new_demo%2520%282%29.mp4%22&x-id=GetObject)
 
 [Demo Video 2](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2e2a4777-bd6e-45a3-bb73-616f3ff511c4/paar-prototype-demo-7.27.22_%282%29.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221212%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221212T180639Z&X-Amz-Expires=86400&X-Amz-Signature=c531a79edbb3f7d8bed1e47e30407e2896328eadb7e7da6aee876ae95677645d&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22paar-prototype-demo-7.27.22%2520%282%29.mp4%22&x-id=GetObject)
